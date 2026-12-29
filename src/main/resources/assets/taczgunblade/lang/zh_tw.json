@@ -1,0 +1,11 @@
+{
+  "item.taczgunblade.gunblade": "投刀「TaCZ」",
+  "taczgunblade.gun.gunblade.name": "投刀「TaCZ」",
+  "taczgunblade.gun.gunblade.desc": "一把能發射拔刀劍的槍刃。按 H 鍵裝填刀。",
+  "pack.taczgunblade.name": "Slash Blade Gun",
+  "pack.taczgunblade.desc": "一把能發射拔刀劍的槍刃。按 H 鍵裝填刀。",
+  "gui.taczgunblade.blade_slot": "拔刀劍槽位",
+  "key.taczgunblade.open_blade_slot": "開啟拔刀劍槽位",
+  "key.categories.taczgunblade": "Slash Blade Gun",
+  "entity.taczgunblade.blade_projectile": "刀投射物"
+}

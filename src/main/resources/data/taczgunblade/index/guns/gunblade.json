@@ -1,0 +1,9 @@
+{
+  "name": "taczgunblade.gun.gunblade.name",
+  "display": "taczgunblade:gunblade_display",
+  "data": "taczgunblade:gunblade_data",
+  "tooltip": "taczgunblade.gun.gunblade.desc",
+  "type": "rifle",
+  "item_type": "taczgunblade:gunblade",
+  "sort": 1
+}

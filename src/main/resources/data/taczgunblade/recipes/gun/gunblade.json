@@ -1,0 +1,15 @@
+{
+  "materials": [
+    { "item": { "item": "slashblade:slashblade" }, "count": 1 },
+    { "item": { "type": "forge:partial_nbt", "item": "slashblade:slashblade", "nbt": "{bladeState:{translationKey:\"item.slashblade.yuzukitukumo\"}}" }, "count": 1 },
+    { "item": { "type": "forge:partial_nbt", "item": "slashblade:slashblade", "nbt": "{bladeState:{translationKey:\"item.slashblade.rodai_netherite\"}}" }, "count": 1 },
+    { "item": { "type": "forge:partial_nbt", "item": "slashblade:slashblade", "nbt": "{bladeState:{translationKey:\"item.slashblade.koseki\"}}" }, "count": 1 },
+    { "item": { "type": "forge:partial_nbt", "item": "slashblade:slashblade", "nbt": "{bladeState:{translationKey:\"item.slashblade.yamato\"}}" }, "count": 1 },
+    { "item": { "item": "slashblade:proudsoul_trapezohedron" }, "count": 64 }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "taczgunblade:gunblade"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

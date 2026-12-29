@@ -1,0 +1,11 @@
+{
+  "item.taczgunblade.gunblade": "投刀「TaCZ」",
+  "taczgunblade.gun.gunblade.name": "投刀「TaCZ」",
+  "taczgunblade.gun.gunblade.desc": "A gun-blade that launches a SlashBlade. Load a blade with the H key.",
+  "pack.taczgunblade.name": "Slash Blade Gun",
+  "pack.taczgunblade.desc": "A gun-blade that launches a SlashBlade. Load a blade with the H key.",
+  "gui.taczgunblade.blade_slot": "SlashBlade Slot",
+  "key.taczgunblade.open_blade_slot": "Open SlashBlade Slot",
+  "key.categories.taczgunblade": "Slash Blade Gun",
+  "entity.taczgunblade.blade_projectile": "Blade Projectile"
+}

@@ -1,0 +1,10 @@
+{
+  "model": "taczgunblade:gun/gunblade_geo",
+  "texture": "taczgunblade:gun/gunblade",
+  "iron_zoom": 1.2,
+  "model_fov": 60,
+  "zoom_model_fov": 45,
+  "hud": "taczgunblade:gun/hud/gunblade",
+  "slot": "taczgunblade:gun/slot/gunblade",
+  "third_person_animation": "taczgunblade_none"
+}
